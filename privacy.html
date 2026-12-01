@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jarvis — Privacy Policy</title>
+  <meta name="description" content="Chính sách quyền riêng tư của Jarvis. Privacy Policy for Jarvis.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p><a href="./">← Jarvis</a></p>
+    <h1>Chính sách quyền riêng tư / Privacy Policy</h1>
+    <p class="muted">Hiệu lực từ / Effective: 2026-12-01</p>
+
+    <section lang="vi">
+      <h2>Tiếng Việt</h2>
+
+      <h3>Ai dùng ứng dụng này</h3>
+      <p>Jarvis là trợ lý cá nhân tự cài đặt, chạy trên máy của chủ sở hữu. Chỉ chủ sở hữu dùng và chỉ tài khoản Google của chính chủ sở hữu được kết nối. Ứng dụng không thu thập dữ liệu của người khác.</p>
+
+      <h3>Quyền Google mà Jarvis xin</h3>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/calendar</code> — đọc lịch; tạo, dời, huỷ sự kiện. Mọi thay đổi trên lịch chỉ thực hiện sau khi chủ sở hữu bấm xác nhận.</li>
+        <li><code>https://www.googleapis.com/auth/gmail.readonly</code> — đọc mail để tóm tắt và báo mail quan trọng.</li>
+        <li><code>https://www.googleapis.com/auth/gmail.compose</code> — chỉ dùng để tạo bản nháp trả lời. Jarvis không có chức năng gửi mail; chủ sở hữu tự mở Gmail để xem và gửi.</li>
+      </ul>
+
+      <h3>Dữ liệu được lưu ở đâu</h3>
+      <ul>
+        <li>Refresh token của Google được mã hoá và lưu trong cơ sở dữ liệu trên máy của chủ sở hữu. Access token chỉ nằm trong bộ nhớ. Token không được ghi ra log.</li>
+        <li>Jarvis không sao chép hộp thư hay lịch về máy. Có lưu cục bộ: bản tin buổi sáng ngắn (tóm tắt lịch và mail trong ngày) và dấu đã gửi nhắc để không nhắc trùng.</li>
+        <li>Không có máy chủ của bên phát triển nào nhận dữ liệu này: ứng dụng chạy hoàn toàn trên hạ tầng của chủ sở hữu.</li>
+      </ul>
+
+      <h3>Chia sẻ với bên thứ ba</h3>
+      <ul>
+        <li>Để trả lời câu hỏi hoặc tóm tắt theo yêu cầu của chủ sở hữu, Jarvis gửi <strong>đoạn liên quan</strong> (ví dụ tiêu đề, giờ sự kiện, người gửi và nội dung mail, cắt ngắn) tới dịch vụ AI Claude của Anthropic, qua tài khoản Claude của chính chủ sở hữu. Không gửi cả hộp thư hay cả lịch. Chủ sở hữu đã tắt tuỳ chọn cho phép dùng hội thoại để huấn luyện mô hình.</li>
+        <li>Mail thuộc nhãn hoặc người gửi mà chủ sở hữu đánh dấu loại trừ không bao giờ được gửi tới dịch vụ AI, kể cả tiêu đề.</li>
+        <li>Thông báo nhắc việc đi qua dịch vụ push của trình duyệt (Google, Apple, Mozilla, Microsoft) ở dạng mã hoá đầu-cuối.</li>
+        <li>Dữ liệu không được bán, không dùng cho quảng cáo, không chuyển cho ai khác.</li>
+      </ul>
+
+      <h3>Tuân thủ chính sách dữ liệu người dùng của Google</h3>
+      <p>Việc Jarvis sử dụng và chuyển thông tin nhận được từ Google API tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, bao gồm các yêu cầu Limited Use.</p>
+
+      <h3>Thu hồi quyền và xoá dữ liệu</h3>
+      <ul>
+        <li>Trong Jarvis: bấm <strong>Ngắt kết nối</strong> — Jarvis thu hồi quyền phía Google và xoá token.</li>
+        <li>Hoặc tại <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      </ul>
+
+      <h3>Liên hệ</h3>
+      <p>Qua email hỗ trợ hiển thị trên màn hình xin quyền của Google khi kết nối ứng dụng.</p>
+    </section>
+
+    <hr>
+
+    <section lang="en">
+      <h2>English</h2>
+
+      <h3>Who uses this app</h3>
+      <p>Jarvis is a self-hosted personal assistant running on its owner's own machine. Only the owner uses it, and only the owner's own Google account is connected. The app does not collect data about anyone else.</p>
+
+      <h3>Google permissions requested</h3>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/calendar</code> — read events; create, move and cancel events. Every change to the calendar happens only after the owner confirms it.</li>
+        <li><code>https://www.googleapis.com/auth/gmail.readonly</code> — read mail to summarise it and flag important messages.</li>
+        <li><code>https://www.googleapis.com/auth/gmail.compose</code> — used only to create reply drafts. Jarvis has no send function; the owner opens Gmail to review and send.</li>
+      </ul>
+
+      <h3>Where data is stored</h3>
+      <ul>
+        <li>The Google refresh token is encrypted and stored in a database on the owner's machine. Access tokens are kept in memory only. Tokens are never written to logs.</li>
+        <li>Jarvis does not copy the mailbox or calendar locally. Stored locally: a short morning briefing (summary of the day's events and mail) and markers of reminders already sent, to avoid duplicates.</li>
+        <li>No developer-operated server receives this data: the app runs entirely on the owner's infrastructure.</li>
+      </ul>
+
+      <h3>Sharing with third parties</h3>
+      <ul>
+        <li>To answer the owner's questions or produce requested summaries, Jarvis sends <strong>relevant excerpts</strong> (e.g. event titles and times, mail senders and truncated mail content) to Anthropic's Claude AI service, through the owner's own Claude account. It never sends the whole mailbox or calendar. The owner has disabled the option that allows conversations to be used for model training.</li>
+        <li>Mail under labels or from senders the owner has excluded is never sent to the AI service, not even its subject.</li>
+        <li>Reminder notifications go through the browser's push service (Google, Apple, Mozilla, Microsoft), end-to-end encrypted.</li>
+        <li>Data is not sold, not used for advertising, and not transferred to anyone else.</li>
+      </ul>
+
+      <h3>Google API Services User Data Policy</h3>
+      <p>Jarvis's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h3>Revoking access and deleting data</h3>
+      <ul>
+        <li>In Jarvis: click <strong>Disconnect</strong> — Jarvis revokes access on Google's side and deletes the token.</li>
+        <li>Or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      </ul>
+
+      <h3>Contact</h3>
+      <p>Via the support email shown on Google's consent screen when connecting the app.</p>
+    </section>
+  </main>
+</body>
+</html>
